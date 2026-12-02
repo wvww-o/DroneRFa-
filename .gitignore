@@ -1,0 +1,15 @@
+/build/
+/main.pdf
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex
+*.synctex.gz
+*.toc
+*.xdv
+.DS_Store
+Thumbs.db

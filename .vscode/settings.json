@@ -1,0 +1,33 @@
+{
+  "latex-workshop.latex.outDir": "%DIR%/build",
+  "latex-workshop.latex.autoBuild.run": "never",
+  "latex-workshop.latex.tools": [
+    {
+      "name": "latexmk-xelatex",
+      "command": "latexmk",
+      "args": [
+        "-cd",
+        "-xelatex",
+        "-synctex=1",
+        "-interaction=nonstopmode",
+        "-file-line-error",
+        "-halt-on-error",
+        "-outdir=%OUTDIR%",
+        "%DOC%"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "XeLaTeX + BibTeX (latexmk)",
+      "tools": ["latexmk-xelatex"]
+    }
+  ],
+  "latex-workshop.view.pdf.viewer": "tab",
+  "files.encoding": "utf8",
+  "files.eol": "\n",
+  "python.analysis.extraPaths": [
+    "C:\\Users\\33404\\.kendryte\\k230_canmv_stubs\\b77d458260c8eb366c8f24af93dd0b4746bfc9ce"
+  ],
+  "python.analysis.stubPath": "C:\\Users\\33404\\.kendryte\\k230_canmv_pylance\\534eaef2647f2301\\typings"
+}

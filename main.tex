@@ -1,0 +1,26 @@
+\documentclass[UTF8,fontset=fandol,a4paper]{ctexart}
+\usepackage[margin=25mm]{geometry}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\graphicspath{{figures/}}
+\title{论文标题}
+\author{作者一 \and 作者二 \and 作者三}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+在此概述研究问题、方法、主要结果和结论。
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}
